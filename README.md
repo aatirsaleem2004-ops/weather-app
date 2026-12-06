@@ -10,7 +10,13 @@ A beautiful Flutter weather app with live data from [WeatherAPI.com](https://www
 
 | Home | Map | Locations | Settings |
 | --- | --- | --- | --- |
-| ![Home](screenshots/home.png) | ![Map](screenshots/map.png) | ![Locations](screenshots/locations.png) | ![Settings](screenshots/settings.png) |
+| ![Home](<img width="720" height="1600" alt="WhatsApp Image 2026-12-06 at 9 21 35 AM" src="https://github.com/user-attachments/assets/9483a424-1404-4393-ad37-615cdc905295" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-06 at 9 21 35 AM (1)" src="https://github.com/user-attachments/assets/8c6036df-0f49-4f1c-abaf-553503a1dce2" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-06 at 9 21 36 AM" src="https://github.com/user-attachments/assets/af0f219f-274c-4b48-bdd0-246dd9f5b3fe" />
+) | ![Map](<img width="720" height="1600" alt="WhatsApp Image 2026-12-06 at 9 21 36 AM (1)" src="https://github.com/user-attachments/assets/e057acca-60d9-4202-b50e-5350a16a80fd" />
+) | ![Locations](<img width="720" height="1600" alt="WhatsApp Image 2026-12-06 at 9 21 37 AM" src="https://github.com/user-attachments/assets/e441d450-656f-4658-8e21-bf4a39f198b9" />
+) | ![Settings](<img width="720" height="1600" alt="WhatsApp Image 2026-12-06 at 9 21 38 AM" src="https://github.com/user-attachments/assets/5acde6b0-7c60-44f9-b421-3717d817d0d9" />
+) |
 
 ## Features
 
