@@ -1,0 +1,72 @@
+name: weather_app
+description: "Weather app — WeatherAPI.com, SQLite favourites/recents/settings/cache"
+publish_to: 'none'
+version: 1.2.61+64
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  sqflite: ^2.4.2
+  sqflite_common_ffi: ^2.3.6
+  sqflite_common_ffi_web: ^1.1.1
+  geolocator: ^13.0.2
+  path: ^1.9.0
+  flutter_map: ^8.3.2
+  latlong2: ^0.10.1
+  # lottie 3.3.3, not ^3.6.1: lottie >=3.4.0 needs Dart SDK >=3.11.0,
+  # but this project builds on Dart 3.10.4 (Flutter 3.38.5).
+  lottie: ^3.3.3
+  # Weather ambience (v1.2.26): looping rain / thunder / wind / birds.
+  audioplayers: ^6.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/animations/
+    - assets/sounds/
+    - assets/images/
+  # v1.2.48: Plus Jakarta Sans — the screenshot app's font (the
+  # sidebar's CSS uses "Plus Jakarta Sans", and the Flutter app had
+  # NO font at all, so it rendered in Flutter's default font). The
+  # TTFs are the Google Fonts latin static instances (OFL license),
+  # weights 400/500/600/700/800, bundled under assets/fonts/.
+  fonts:
+    - family: Plus Jakarta Sans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/PlusJakartaSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/PlusJakartaSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/PlusJakartaSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/PlusJakartaSans-ExtraBold.ttf
+          weight: 800
+
+# v1.2.61: launcher icon — the approved blue icon (assets/icon/app_icon.png).
+# The adaptive background is the icon tile's own blue so the transparent
+# corners blend seamlessly on every launcher mask shape.
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#3588DA"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    background_color: "#3588DA"
+    theme_color: "#3588DA"
